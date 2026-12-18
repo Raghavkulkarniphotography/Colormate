@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Neon Cab Drift</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hud">
+  <div id="money">$0</div>
+  <div id="job">Loading city...</div>
+  <div id="timer"></div>
+  <div class="lab">Passenger mood</div><div class="bar"><i id="mood"></i></div>
+</div>
+<div id="spd">0</div>
+<div id="arrow"></div>
+<div id="drift"></div>
+<div id="nitroWrap"><div class="lab">Nitro (fills while drifting)</div><div class="bar"><i id="nitro"></i></div></div>
+<div id="toast"></div>
+<div id="menu">
+  <h1>Neon Cab Drift</h1>
+  <p>Pick up passengers, drift through the rain, get them there on time.</p>
+  <p>Drifts, air time and near-misses raise your tip. Crashes make passengers hate you.</p>
+  <p><b>W/S</b> gas and brake &nbsp; <b>A/D</b> steer &nbsp; <b>Space</b> handbrake drift &nbsp; <b>Shift</b> nitro &nbsp; <b>R</b> respawn</p>
+  <p>Stop inside the glowing beam to pick up or drop off. Hit the orange ramps fast to fly.</p>
+  <button id="go">Start shift</button>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/GammaCorrectionShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
