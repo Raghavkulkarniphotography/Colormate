@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Street Rush 3D</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hud">
+  <div>Score <b id="sc">0</b></div>
+  <div id="combo"></div>
+  <div id="spd">0 km/h</div>
+</div>
+<div id="veh">
+  <button data-i="0">1 Car</button>
+  <button data-i="1">2 Bike</button>
+  <button data-i="2">3 Truck</button>
+  <button data-i="3">4 Plane</button>
+</div>
+<div id="menu">
+  <h1>Street Rush 3D</h1>
+  <p><b>Drive:</b> W A S D or arrow keys &nbsp; <b>Brake:</b> Space &nbsp; <b>Boost:</b> Shift</p>
+  <p><b>Plane:</b> W/S throttle, A/D turn, reach speed 38+, then Space to climb, Shift to dive</p>
+  <p><b>Switch vehicle any time:</b> keys 1 2 3 4</p>
+  <button id="go">Play</button>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#1a1d24;font-family:"Trebuchet MS",Verdana,sans-serif;color:#fff;user-select:none}
+canvas{display:block}
+#hud{position:fixed;top:14px;left:16px;font-size:22px;text-shadow:0 2px 6px #000a}
+#hud b{font-size:34px}
+#combo{color:#ffd23f;min-height:26px;font-weight:bold}
+#spd{opacity:.85;font-size:18px;margin-top:4px}
+#veh{position:fixed;top:14px;right:16px;display:flex;gap:8px}
+#veh button{background:#000a;color:#fff;border:2px solid #fff4;border-radius:8px;padding:8px 14px;font:inherit;cursor:pointer}
+#veh button.on{background:#ff5a36;border-color:#fff}
+#menu{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:#0009;text-align:center;padding:20px}
+#menu h1{font-size:clamp(40px,8vw,84px);margin:0 0 14px;letter-spacing:2px;text-shadow:0 4px 0 #ff5a36}
+#menu p{margin:2px;font-size:17px;opacity:.9}
+#go{margin-top:22px;background:#ff5a36;color:#fff;border:0;border-radius:10px;padding:14px 46px;font:bold 24px inherit;font-family:inherit;cursor:pointer}
+#go:hover{background:#ff7a58}
